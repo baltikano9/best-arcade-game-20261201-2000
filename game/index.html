@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VOID HARVEST</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #05031a; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; }
+  canvas {
+    display: block;
+    width: min(100vw, calc(100vh * 16 / 9));
+    height: min(100vh, calc(100vw * 9 / 16));
+    background: #070520;
+    cursor: crosshair;
+    outline: none;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" tabindex="0"></canvas>
+<!-- One job per file; classic scripts share the VH namespace, main.js starts the loop last. -->
+<script src="src/config.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/world.js"></script>
+<script src="src/player.js"></script>
+<script src="src/shards.js"></script>
+<script src="src/asteroids.js"></script>
+<script src="src/hud.js"></script>
+<script src="src/debug.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
